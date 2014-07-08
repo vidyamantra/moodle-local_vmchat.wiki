@@ -31,5 +31,7 @@ It has almost no overhead on Moodle server but rather uses Vidya Mantra servers 
 1. getkey module must be installed under local folder.
 2. Unzip the archive file and place the vmchat folder in local folder of Moodle.
 3. Go to Site Administration > GetKey and register for API Key.
-4. Logout and then login again.
-5. You should now see footer chat on your Moodle.
+4. To enable vmchat go to Site Administration > vmchat and enable it.
+![vmchat](https://www.vidyamantra.com/github/enable_chat.png)
+5. Logout and then login again.
+6. You should now see footer chat on your Moodle.
