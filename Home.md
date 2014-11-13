@@ -35,3 +35,11 @@ It has almost no overhead on Moodle server but rather uses Vidya Mantra servers 
 ![vmchat](https://www.vidyamantra.com/github/enable_chat.png)
 5. Logout and then login again.
 6. You should now see footer chat on your Moodle.
+
+### Troubleshooting
+
+1. Go to Adminstration > Vm Chat or directly go to URL http://yourwebsite.com/moodle/local/vmchat/index.php
+2. There are two options in "How to deal with jQuery" dropdown, try changing option and see if it works with current theme.
+3. Clear all cache from Moodle and browser and logout-login from Moodle and see final results.
+
+If problem persists, send an email to support@vidyamantra.com with screenshots.
