@@ -1,3 +1,24 @@
+### 1.2.2 (Build: 2014111300)
+* New setting added to resolve jQuery confliction(in some themes)
+* Js file directly included in header to avoid delay in lodaing
+* Include.js file removed
+
+### 1.2.1 (Build: 2014110500)
+* If Api key missing and vmchat is enable, authentication error msg display. In that case, We check key and disable vmchat and delete addition html header content due to unavailability of key. Hence error msg disappear. 
+
+### 1.2 (Build: 2014102900)
+* JQuery handling - Initially jQuery is directly included in Moodle header. Now code will check existence of jQuery, if require then only included. 
+* Tooltip added for close and expand button
+* Correction of spelling mistake
+* Image updated
+* fixed bug - display list box gives js error on click when only one user (v 1.1 #6)
+* Cookie deleted on logout.
+
+
+### 1.1 (Build: 2014081400)
+* Added Binary support
+* On new message arrival common chat box highlighting instead of jump.
+
 ### 1.0.3 (Build: 2013051400)
 * Display a footer bar for chat only for logged-in users.
 * User can close this bar to exit himself from chat.
