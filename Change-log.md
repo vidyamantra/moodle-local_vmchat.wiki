@@ -1,3 +1,11 @@
+### 1.2.4 (Build: 2015082500)
+* Version update bug fix
+* NodeServer Support added
+* iPad, iPhone bug fixing
+
+### 1.2.3 (Build: 2015082500)
+* PostgreSQL bug fixed
+
 ### 1.2.2 (Build: 2014111300)
 * New setting added to resolve jQuery confliction(in some themes)
 * Js file directly included in header to avoid delay in lodaing
