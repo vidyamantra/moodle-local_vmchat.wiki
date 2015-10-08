@@ -36,6 +36,10 @@ It has almost no overhead on Moodle server but rather uses Vidya Mantra servers 
 5. Logout and then login again.
 6. You should now see footer chat on your Moodle.
 
+### Warning
+App needs non-private mode browsing to work.
+If using iPhone, iPad, or iPod touch turn Private Browsing off on your device.
+
 ### Troubleshooting
 
 1. Go to Adminstration > Vm Chat or directly go to URL http://yourwebsite.com/moodle/local/vmchat/index.php
