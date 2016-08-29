@@ -1,6 +1,6 @@
 ### 2.0 (Build: 2016082900)
-* AMD support added to fix jQuery conflict with themes (issue #8)
-* In ipad, Private chat window reset to blank on page refresh has been fixed(issue #6)
+* AMD support added to fix jQuery conflict with themes [issue #8](https://github.com/vidyamantra/moodle-local_vmchat/issues/8)
+* In ipad, Private chat window reset to blank on page refresh has been fixed [issue #6] (https://github.com/vidyamantra/moodle-local_vmchat/issues/6)
 * Used Moodle jQuery
 * Removed jQuery setting
 * Removed code embedding in additional html header
